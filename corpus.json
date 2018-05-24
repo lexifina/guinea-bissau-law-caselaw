@@ -1,0 +1,12 @@
+{
+  "path": "guinea-bissau/national/caselaw",
+  "name": "Guinea-Bissau: case law",
+  "language": "pt",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "gw/national/caselaw",
+  "coverage": "2 published decisions of the courts of Guinea-Bissau and of international courts in its cases, one file and one commit each, dated the day of decision",
+  "licence": "CC0-1.0 (arrangement); decisions under their sources' terms",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

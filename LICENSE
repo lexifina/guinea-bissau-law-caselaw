@@ -1,0 +1,9 @@
+Lexifina's own work in this repository (layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/ . The decisions themselves are reused under the terms of their sources, listed below.
+
+Court decisions are official judicial texts. Official texts of a legislative, administrative or judicial nature are excluded from copyright protection in the OAPI member states, Guinea-Bissau included (Bangui Agreement, Annex VII, article 6).
+
+Sources and their terms:
+
+- Community Court of Justice of ECOWAS (https://courtecowas.org): judgments published free of charge by the Court. No licence is stated; reproduced as official judicial texts.
+
+Court decisions are reproduced unchanged, as public court records, with the source named in each file and commit (`Source:`), for free, non-commercial public access. Protected matters are left out (see README).
